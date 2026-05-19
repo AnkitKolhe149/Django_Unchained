@@ -1,3 +1,4 @@
+day1 :
 djangoproject.com
 pip install uv
 setup python -m venv venv or uv venv
@@ -14,4 +15,9 @@ django-admin :
  to run the app 
 
 2.
+
+
+Day2 
+basic flow in django: 
+user-> request-> urls.py-> views.py-> db/templates-> response -> user
 
